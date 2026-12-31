@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --app-bg: #f4f6f5;
+  --app-bg-color: #f4f6f5;
+
+  /* Default Brand Theme: Emerald */
+  --brand-50: 236 253 245;
+  --brand-100: 209 250 229;
+  --brand-200: 167 243 208;
+  --brand-300: 110 231 183;
+  --brand-400: 52 211 153;
+  --brand-500: 16 185 129;
+  --brand-600: 5 150 105;
+  --brand-700: 4 120 87;
+  --brand-800: 6 95 70;
+  --brand-900: 6 78 59;
+  --brand-950: 2 44 34;
+
+  --brand-grad-from: #047857;
+  --brand-grad-via: #059669;
+  --brand-grad-to: #0f766e;
+  --brand-fab-shadow: 0 10px 25px -5px rgba(5, 150, 105, 0.45), 0 4px 10px -2px rgba(5, 150, 105, 0.25);
+}
+
+@layer base {
+  html {
+    background-color: var(--app-bg-color);
+    background-image: var(--app-bg);
+    background-attachment: fixed;
+    color: #0f172a;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    background: transparent;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    overflow-x: hidden;
+  }
+}
+
+@layer utilities {
+  .app-bg {
+    background-color: var(--app-bg-color);
+    background-image: var(--app-bg);
+    background-attachment: fixed;
+  }
+
+  .brand-gradient {
+    background-image: linear-gradient(
+      135deg,
+      var(--brand-grad-from) 0%,
+      var(--brand-grad-via) 50%,
+      var(--brand-grad-to) 100%
+    );
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .pb-safe {
+    padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+  }
+}

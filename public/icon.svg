@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="120" fill="#059669"/>
+  <rect x="96" y="148" width="320" height="224" rx="40" fill="#ffffff" fill-opacity="0.16"/>
+  <rect x="112" y="164" width="288" height="192" rx="28" fill="#ffffff"/>
+  <path d="M112 216H400" stroke="#d1fae5" stroke-width="10"/>
+  <rect x="296" y="232" width="116" height="60" rx="20" fill="#047857"/>
+  <circle cx="332" cy="262" r="12" fill="#a7f3d0"/>
+  <text x="150" y="310" fill="#065f46" font-family="system-ui, -apple-system, sans-serif" font-size="68" font-weight="800">Rp</text>
+</svg>
